@@ -2,7 +2,7 @@
 
 > 把毛孩子的每一天，照顾得清楚又温柔。
 
-**[浏览官网](https://mochi.mx1011.workers.dev/)** · **[手机预览](https://mochi.mx1011.workers.dev/mobile)** · **[下载最新正式版](https://github.com/Leaves1H/mochi-pet-releases/releases/latest)**
+**[浏览官网](https://mochi.loiol.top/)** · **[安装与下载](https://mochi.loiol.top/download)** · **[下载最新正式版](https://github.com/Leaves1H/mochi-pet-releases/releases/latest)**
 
 ---
 
